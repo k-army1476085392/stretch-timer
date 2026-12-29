@@ -14,12 +14,17 @@
   <script type="module" src="https://cdn.jsdelivr.net/npm/@pyscript/core@0.7.31/dist/core.js"></script>
 </head>
 
-<!-- body의 class가 focus(집중), rest(휴식), done(휴식 끝) 중 무엇인지에 따라 화면이 바뀐다 -->
-<body class="focus">
+<!--
+  body의 class에 따라 화면이 바뀐다. main.py가 class를 바꾼다.
+  focus(집중), rest(휴식), done(휴식 끝)
+  집중 화면은 ready(시작 전), running(흐르는 중), paused(멈춤)로 한 번 더 나뉜다.
+-->
+<body class="focus ready">
 
   <header>
     <h1>스트레칭·눈 휴식 타이머</h1>
-    <p>오늘 휴식 <span id="count">0</span>회</p>
+    <!-- 4주차에 휴식 횟수를 저장하면서 hidden을 지운다 -->
+    <p hidden>오늘 휴식 <span id="count">0</span>회</p>
   </header>
 
   <main>
@@ -27,26 +32,34 @@
     <div class="window">
       <img class="mountain" src="images/mountain.svg" alt="">
       <img class="move" id="move-picture" src="images/move-01.svg" alt="먼 산을 바라보는 사람의 뒷모습">
-      <div class="blind"></div>
+      <div class="blind" id="blind"></div>
     </div>
 
     <!-- 집중 화면 -->
     <section id="focus-screen" aria-label="집중 화면">
       <p class="big-time" id="focus-time" role="timer">50:00</p>
-      <p class="guide">집중 시간이에요. <span>블라인드가 다 올라가면 쉬어요.</span></p>
 
-      <div class="buttons">
-        <button type="button" id="start" class="main-button">시작</button>
-        <button type="button" id="pause">일시정지</button>
-        <button type="button" id="reset">초기화</button>
+      <div class="guide guide-stack" role="status">
+        <p class="when-ready">시작을 누르면 블라인드가 조금씩 올라가요.</p>
+        <p class="when-running">집중 시간이에요. <span>블라인드가 다 올라가면 쉬어요.</span></p>
+        <p class="when-paused">잠시 멈췄어요. <span>시작을 누르면 이어서 가요.</span></p>
       </div>
 
+      <!-- disabled는 '지금은 누를 수 없음'이라는 뜻이다. Python이 준비되면 시작 버튼이 켜진다 -->
+      <div class="buttons">
+        <button type="button" id="start" class="main-button" disabled>시작</button>
+        <button type="button" id="pause" disabled>일시정지</button>
+        <button type="button" id="reset" disabled>초기화</button>
+      </div>
+
+      <!-- 시간은 시작하기 전에만 바꿀 수 있다 -->
       <div class="settings">
         <label>집중 <input type="number" id="focus-minutes" min="1" max="60" value="50">분</label>
         <label>휴식 <input type="number" id="rest-minutes" min="1" max="30" value="5">분</label>
       </div>
 
-      <div class="alarm">
+      <!-- 4주차에 알림을 만들면서 hidden을 지운다 -->
+      <div class="alarm" hidden>
         <p>쉬는 시간이 되면 화면에 알림을 띄워요.</p>
         <button type="button" id="alarm">알림 켜기</button>
       </div>
@@ -77,15 +90,9 @@
     </section>
   </main>
 
-  <!-- 2주차 확인용: 3주차에 타이머를 연결하면서 지운다 -->
-  <footer id="preview">
-    <p>2주차 확인용 버튼이에요. 타이머 버튼은 3주차에, 알림은 4주차에 연결해요.</p>
-    <div>
-      <button type="button" value="focus">집중 화면</button>
-      <button type="button" value="rest">휴식 화면</button>
-      <button type="button" value="done">휴식 끝 화면</button>
-    </div>
-  </footer>
+  <!-- 소리: 집중이 끝날 때(rest)와 휴식이 끝날 때(done) -->
+  <audio id="rest-sound" src="sounds/rest.mp3" preload="auto"></audio>
+  <audio id="done-sound" src="sounds/done.mp3" preload="auto"></audio>
 
   <!-- Python이 5초 안에 시작되지 않으면 보인다. 시작되면 main.py가 지운다 -->
   <p id="python-wait">Python이 아직 시작되지 않았어요. 인터넷 연결을 확인해 주세요. 파일을 더블클릭해서 열었다면 VS Code의 Live Server로 열어 주세요.</p>
