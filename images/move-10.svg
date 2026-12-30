@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-250 -125 1000 625">
+<!-- 벽을 짚고 한 발을 뒤로 빼 종아리를 늘리는 모습 -->
+<rect x="440" y="-125" width="310" height="604" fill="#f7f5ea"/>
+<rect x="440" y="-125" width="7" height="604" fill="#ddd7c1"/>
+<rect x="-250" y="478" width="1000" height="24" fill="#dcc8a2"/>
+<rect x="-250" y="478" width="1000" height="5" fill="#b99c6c"/>
+<path d="M228 286L112 446" fill="none" stroke="#cfc3a4" stroke-width="47" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M228 286L112 446" fill="none" stroke="#f3ecdb" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(108 464) rotate(0) scale(1)"><path d="M-13 -16H12C16 -6 34 -6 43 0C49 4 49 13 41 13H-10C-17 13 -18 -4 -13 -16Z" fill="#e57f5f"/>
+</g>
+<path d="M228 286L326 346L312 450" fill="none" stroke="#cfc3a4" stroke-width="47" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M228 286L326 346L312 450" fill="none" stroke="#f3ecdb" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(312 464) rotate(0) scale(1)"><path d="M-13 -16H12C16 -6 34 -6 43 0C49 4 49 13 41 13H-10C-17 13 -18 -4 -13 -16Z" fill="#e57f5f"/>
+</g>
+<path d="M230 282C256 240 280 206 300 168" fill="none" stroke="#d79c22" stroke-width="73" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230 282C256 240 280 206 300 168" fill="none" stroke="#f2bd3f" stroke-width="68" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(316 142) rotate(8) scale(0.8)"><path d="M-20 -16C-34 -50 -22 -88 14 -88C38 -88 46 -72 46 -56L55 -41C56 -36 53 -34 47 -34C49 -22 45 -11 34 -8C26 -6 18 -7 12 -3V16H-18Z" fill="#d9a07a"/>
+<path d="M-20 13C-12 20 6 20 14 13" fill="none" stroke="#d79c22" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-25 -24C-42 -58 -26 -97 14 -97C42 -97 52 -80 47 -65C37 -72 27 -70 21 -63C23 -52 15 -46 10 -39C5 -48 -7 -47 -7 -34C-7 -22 -13 -14 -21 -12C-24 -15 -25 -20 -25 -24Z" fill="#2b3330"/>
+<ellipse cx="1" cy="-36" rx="8" ry="11" fill="#d9a07a"/>
+<path d="M-1 -40q5 3 2 8" fill="none" stroke="#c48a66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="35" cy="-50" r="3.8" fill="#2b3330"/>
+<path d="M35 -21q6 2 10 -1" fill="none" stroke="#8a4b35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M302 184L362 214" fill="none" stroke="#d79c22" stroke-width="35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M302 184L362 214" fill="none" stroke="#f2bd3f" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M362 214L424 166" fill="none" stroke="#d79c22" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M362 214L424 166" fill="none" stroke="#f2bd3f" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424 176C432 160 434 138 436 120" fill="none" stroke="#c48a66" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M424 176C432 160 434 138 436 120" fill="none" stroke="#d9a07a" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 384V428" fill="none" stroke="#fffaf0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 451L49.158 420.906L70.842 420.906Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 384V428" fill="none" stroke="#d9532c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 451L49.158 420.906L70.842 420.906Z" fill="#d9532c" stroke="#d9532c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

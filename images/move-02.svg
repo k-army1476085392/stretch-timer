@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-250 -125 1000 625">
+<!-- 한 손을 머리에 얹고 목을 옆으로 기울이는 모습 -->
+<path d="M112 620C112 470 114 376 142 348C168 322 214 318 228 300H272C286 318 332 322 358 348C386 376 388 470 388 620Z" fill="#f2bd3f"/>
+<path d="M222 306C240 330 260 330 278 306" fill="none" stroke="#d79c22" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 420C156 470 154 520 154 600M340 420C344 470 346 520 346 600" fill="none" stroke="#d79c22" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M213 272C236 262 258 258 273 262C274 274 277 286 281 294V300C266 324 234 324 219 300Z" fill="#d9a07a"/>
+<g transform="rotate(-19 250 290)"><path d="M221 214H281V272C268 300 232 300 221 280Z" fill="#d9a07a"/>
+<path d="M221 256C238 280 262 280 281 256V272C262 292 238 294 221 274Z" fill="#c48a66"/>
+<ellipse cx="190" cy="174" rx="12" ry="19" fill="#d9a07a"/>
+<ellipse cx="310" cy="174" rx="12" ry="19" fill="#d9a07a"/>
+<circle cx="196" cy="150" r="11" fill="#d9a07a"/>
+<circle cx="304" cy="150" r="11" fill="#d9a07a"/>
+<path d="M191 146C191 214 216 254 250 254C284 254 309 214 309 146C309 104 290 90 250 90C210 90 191 104 191 146Z" fill="#d9a07a"/>
+<circle cx="216" cy="204" r="12" fill="#e57f5f" opacity=".28"/>
+<circle cx="284" cy="204" r="12" fill="#e57f5f" opacity=".28"/>
+<circle cx="227" cy="176" r="5.5" fill="#2b3330"/>
+<circle cx="273" cy="176" r="5.5" fill="#2b3330"/>
+<path d="M217 158q10 -6 20 -1M263 157q10 -5 20 1" fill="none" stroke="#2b3330" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 184q-5 12 3 14" fill="none" stroke="#c48a66" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 220q14 11 28 0" fill="none" stroke="#8a4b35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185 160C174 90 206 54 252 54C300 54 327 90 315 160C309 150 306 138 302 126C278 131 240 122 222 102C216 120 204 134 196 141C191 148 189 154 185 160Z" fill="#2b3330"/>
+</g>
+<path d="M152 380L58 212L196 100" fill="none" stroke="#d79c22" stroke-width="57" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M152 380L58 212L196 100" fill="none" stroke="#f2bd3f" stroke-width="52" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="162" cy="392" r="34" fill="#f2bd3f"/>
+<g transform="translate(222 86) rotate(-14) scale(1 1)"><path d="M-24 -17C-10 -23 22 -21 36 -12C43 -7 43 7 36 12C22 21 -10 23 -24 17Z" fill="#d9a07a"/>
+<path d="M12 -7H34M12 3H35M10 12H30" fill="none" stroke="#c48a66" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M373.0 68.7A262 262 0 0 0 259.1 38.2" fill="none" stroke="#fffaf0" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240.155 37.4965L274.192 26.5602L273.346 50.7805Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M373.0 68.7A262 262 0 0 0 259.1 38.2" fill="none" stroke="#d9532c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240.155 37.4965L274.192 26.5602L273.346 50.7805Z" fill="#d9532c" stroke="#d9532c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

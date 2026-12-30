@@ -23,16 +23,17 @@
 
   <header>
     <h1>스트레칭·눈 휴식 타이머</h1>
-    <!-- 4주차에 휴식 횟수를 저장하면서 hidden을 지운다 -->
-    <p hidden>오늘 휴식 <span id="count">0</span>회</p>
+    <p>오늘 휴식 <span id="count">0</span>회</p>
   </header>
 
   <main>
     <!-- 창문: 집중할 때는 블라인드, 휴식할 때는 동작 그림이 보인다 -->
     <div class="window">
-      <img class="mountain" src="images/mountain.svg" alt="">
-      <img class="move" id="move-picture" src="images/move-01.svg" alt="먼 산을 바라보는 사람의 뒷모습">
-      <div class="blind" id="blind"></div>
+      <div class="glass">
+        <img class="mountain" src="images/mountain.svg" alt="">
+        <img class="move" id="move-picture" src="images/move-01.svg" alt="">
+        <div class="blind" id="blind"></div>
+      </div>
     </div>
 
     <!-- 집중 화면 -->
@@ -58,20 +59,27 @@
         <label>휴식 <input type="number" id="rest-minutes" min="1" max="30" value="5">분</label>
       </div>
 
-      <!-- 4주차에 알림을 만들면서 hidden을 지운다 -->
-      <div class="alarm" hidden>
-        <p>쉬는 시간이 되면 화면에 알림을 띄워요.</p>
-        <button type="button" id="alarm">알림 켜기</button>
+      <!--
+        화면 알림: Python이 준비되면 main.py가 아래 상태 가운데 하나를 class에 붙이고,
+        그 상태에 맞는 안내만 보인다.
+        default(아직 안 물어봄), granted(허용), denied(막음), none(쓸 수 없는 브라우저)
+      -->
+      <div class="alarm" id="alarm-box">
+        <p class="when-default">쉬는 시간에 화면 알림도 띄울까요?</p>
+        <button type="button" id="alarm" class="when-default">알림 켜기</button>
+        <p class="when-granted">화면 알림이 켜져 있어요.</p>
+        <p class="when-denied">화면 알림이 막혀 있어 소리와 탭 제목으로만 알려 드려요. 켜려면 주소 왼쪽의 아이콘을 눌러 알림을 허용해 주세요.</p>
+        <p class="when-none">이 브라우저에서는 화면 알림을 쓸 수 없어요. 대신 소리와 탭 제목으로 알려 드려요.</p>
       </div>
     </section>
 
-    <!-- 휴식 화면: 의자에서 일어나도 읽히도록 글자를 크게 한다 -->
+    <!-- 휴식 화면: 의자에서 일어나도 읽히도록 글자를 크게 한다. 빈 곳에는 moves.py의 글이 들어간다 -->
     <section id="rest-screen" aria-label="휴식 화면">
       <p class="small-time">휴식 시간 <span id="rest-time" role="timer">05:00</span></p>
-      <h2 id="move-name">먼 곳 바라보기</h2>
-      <p class="move-time" id="move-time">20초</p>
-      <p class="move-text" id="move-text">창밖처럼 6m쯤 떨어진 곳을 20초 동안 바라보세요. 눈은 천천히 깜박이세요.</p>
-      <p class="move-care" id="move-care">휴대폰은 잠시 내려놓으세요.</p>
+      <h2 id="move-name"></h2>
+      <p class="move-time" id="move-time"></p>
+      <p class="move-text" id="move-text"></p>
+      <p class="move-care" id="move-care"></p>
 
       <div class="notice">
         <p>반동 없이 천천히, 숨은 편하게 쉬세요.</p>
@@ -97,6 +105,7 @@
   <!-- Python이 5초 안에 시작되지 않으면 보인다. 시작되면 main.py가 지운다 -->
   <p id="python-wait">Python이 아직 시작되지 않았어요. 인터넷 연결을 확인해 주세요. 파일을 더블클릭해서 열었다면 VS Code의 Live Server로 열어 주세요.</p>
 
-  <script type="mpy" src="main.py"></script>
+  <!-- main.py가 moves.py도 쓰므로 files에 적어 둔다 -->
+  <script type="mpy" src="main.py" config='{"files": {"moves.py": ""}}'></script>
 </body>
 </html>

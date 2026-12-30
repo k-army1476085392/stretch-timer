@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-250 -125 1000 625">
+<!-- 깍지 낀 손으로 머리 뒤를 받치고 가슴을 펴는 모습 -->
+<path d="M62 214L196 186" fill="none" stroke="#d79c22" stroke-width="51" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 214L196 186" fill="none" stroke="#f2bd3f" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(500 0) scale(-1 1)"><path d="M62 214L196 186" fill="none" stroke="#d79c22" stroke-width="51" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 214L196 186" fill="none" stroke="#f2bd3f" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M112 620C112 470 114 376 142 348C168 322 214 318 228 300H272C286 318 332 322 358 348C386 376 388 470 388 620Z" fill="#f2bd3f"/>
+<path d="M222 306C240 330 260 330 278 306" fill="none" stroke="#d79c22" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 420C156 470 154 520 154 600M340 420C344 470 346 520 346 600" fill="none" stroke="#d79c22" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M219 236H281V300C266 324 234 324 219 300Z" fill="#d9a07a"/>
+<path d="M219 258C238 282 262 282 281 258V274C262 296 238 296 219 274Z" fill="#c48a66"/>
+<path d="M154 380L62 214" fill="none" stroke="#d79c22" stroke-width="59" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154 380L62 214" fill="none" stroke="#f2bd3f" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="164" cy="392" r="34" fill="#f2bd3f"/>
+<g transform="translate(500 0) scale(-1 1)"><path d="M154 380L62 214" fill="none" stroke="#d79c22" stroke-width="59" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M154 380L62 214" fill="none" stroke="#f2bd3f" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="164" cy="392" r="34" fill="#f2bd3f"/>
+</g>
+<ellipse cx="190" cy="169" rx="12" ry="19" fill="#d9a07a"/>
+<ellipse cx="310" cy="169" rx="12" ry="19" fill="#d9a07a"/>
+<circle cx="196" cy="150" r="11" fill="#d9a07a"/>
+<circle cx="304" cy="150" r="11" fill="#d9a07a"/>
+<path d="M191 146C191 214 216 254 250 254C284 254 309 214 309 146C309 91 290 77 250 77C210 77 191 91 191 146Z" fill="#d9a07a"/>
+<circle cx="216" cy="189" r="12" fill="#e57f5f" opacity=".28"/>
+<circle cx="284" cy="189" r="12" fill="#e57f5f" opacity=".28"/>
+<circle cx="227" cy="161" r="5.5" fill="#2b3330"/>
+<circle cx="273" cy="161" r="5.5" fill="#2b3330"/>
+<path d="M217 143q10 -6 20 -1M263 142q10 -5 20 1" fill="none" stroke="#2b3330" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250 169q-5 12 3 14" fill="none" stroke="#c48a66" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M236 205q14 8 28 0" fill="none" stroke="#8a4b35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M185 160C174 90 206 54 252 54C300 54 327 90 315 160C309 150 306 125 302 113C278 118 240 109 222 89C216 107 204 121 196 128C191 148 189 154 185 160Z" fill="#2b3330"/>
+<path d="M92 148L48 160" fill="none" stroke="#fffaf0" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.6474 166.918L50.9995 146.508L57.272 169.917Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 148L48 160" fill="none" stroke="#d9532c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.6474 166.918L50.9995 146.508L57.272 169.917Z" fill="#d9532c" stroke="#d9532c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(500 0) scale(-1 1)"><path d="M92 148L48 160" fill="none" stroke="#fffaf0" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.6474 166.918L50.9995 146.508L57.272 169.917Z" fill="#fffaf0" stroke="#fffaf0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M92 148L48 160" fill="none" stroke="#d9532c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M21.6474 166.918L50.9995 146.508L57.272 169.917Z" fill="#d9532c" stroke="#d9532c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

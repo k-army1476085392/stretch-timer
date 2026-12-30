@@ -32,14 +32,12 @@ body.done {
 
 h1, h2, p { margin: 0; font-weight: normal; }
 
-[hidden] { display: none !important; }  /* hidden을 붙인 것은 숨긴다 */
-
 
 /* 맨 위 줄과 가운데 내용의 폭: 큰 화면에서는 함께 넓어진다 */
 header,
 main {
   width: 100%;
-  max-width: clamp(760px, 150vh, 1440px);
+  max-width: clamp(1000px, 150vh, 1440px);
   margin: 0 auto;
 }
 
@@ -60,15 +58,16 @@ main {
   flex: 1;
   padding: 8px 40px 40px;
   display: grid;
-  grid-template-columns: 5fr 7fr;
+  grid-template-columns: auto 1fr;
   gap: 72px;
   align-items: center;
 }
 
 
-/* 창문 */
+/* 창문: 낮은 화면(vh)이나 좁은 화면(vw)에서는 함께 작아진다 */
 .window {
   position: relative;
+  height: min(66vh, 45vw);
   aspect-ratio: 4 / 5;
   margin-bottom: 18px;
   border: 14px solid var(--frame);
@@ -85,6 +84,13 @@ main {
   background: #e6e2cf;
 }
 
+/* 유리: 그림이 창틀 밖으로 나가지 않게 자른다 */
+.glass {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
 .mountain {
   display: block;
   width: 100%;
@@ -96,8 +102,9 @@ main {
 .move {
   position: absolute;
   bottom: 0;
-  left: 14%;
-  height: 62%;
+  left: 50%;
+  height: 100%;
+  transform: translateX(-50%);
 }
 
 /* 블라인드: --left는 남은 시간의 비율이다 (1은 처음, 0은 끝).
@@ -132,7 +139,7 @@ section { display: none; }
 
 /* 집중 화면 */
 .big-time {
-  font-size: clamp(112px, 15vw, 240px);
+  font-size: clamp(112px, min(15vw, 26vh), 240px);
   line-height: 1;
   letter-spacing: -0.03em;
   margin-left: -0.04em;
@@ -224,17 +231,26 @@ input::-webkit-inner-spin-button { appearance: none; margin: 0; }
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 20px;
+  min-height: 48px;
   margin-top: 24px;
 }
 
 .alarm button { min-height: 48px; }
+
+/* 알림 안내 가운데 지금 상태에 맞는 것만 보여 준다 */
+.when-default, .when-granted, .when-denied, .when-none { display: none; }
+
+.default .when-default,
+.granted .when-granted,
+.denied .when-denied,
+.none .when-none { display: block; }
 
 
 /* 휴식 화면 */
 .small-time { font-size: 21px; font-feature-settings: "tnum"; }
 
 h2 {
-  font-size: clamp(40px, 5.4vw, 68px);
+  font-size: clamp(40px, min(5.4vw, 7.5vh), 68px);
   line-height: 1.2;
 }
 
@@ -245,8 +261,8 @@ h2 {
 .move-care { margin-top: 12px; font-size: 21px; }
 
 .notice {
-  margin-top: 32px;
-  padding-top: 20px;
+  margin-top: 24px;
+  padding-top: 16px;
   border-top: 1.5px solid #a9c2b5;
 }
 
@@ -279,9 +295,9 @@ h2 {
     padding: 0 20px 32px;
   }
 
-  .window { aspect-ratio: 5 / 4; width: 100%; max-height: 40vh; border-width: 10px; }
+  .window { aspect-ratio: 8 / 5; width: 100%; height: auto; max-height: 40vh; border-width: 10px; }
   .window::after { left: -20px; right: -20px; bottom: -28px; }
-  .move { height: 84%; }
+  .move { height: 125%; }
 
   .big-time { font-size: clamp(96px, 34vw, 150px); }
   .guide { font-size: 18px; margin-top: 8px; }
@@ -289,9 +305,10 @@ h2 {
   .focus .buttons button { flex: 1; padding: 0 8px; }
   .settings { margin-top: 24px; }
 
-  .move-text { font-size: 23px; margin-top: 12px; }
+  h2 { font-size: clamp(32px, 8.8vw, 60px); }
+  .move-text { font-size: 21px; margin-top: 12px; }
   .move-time { font-size: 25px; }
-  .notice { margin-top: 24px; padding-top: 16px; }
+  .notice { margin-top: 16px; padding-top: 12px; }
 
   #python-wait { padding: 16px 20px; }
 }
